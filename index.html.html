@@ -1,0 +1,86 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Dashboard Kehadiran Pengisian Evaluasi Alumni</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--az6:#0068D6;--az9:#00285A;--az5:#007FFF;--az1:#D2E8FF;--y:#FFC20E;--o:#F7841E;--bg:#F5F8FC;--sf:#fff;--tx:#14213D;--mu:#5B6B82;--bd:#D9E2EE;--track:#EDF2F8;--sh:0 4px 12px rgba(0,40,90,.08);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0B1830;--sf:#12264A;--tx:#EAF1FB;--mu:#A9B9D0;--bd:#24407A;--track:#1B3566;--az6:#6FB3FF}}
+:root[data-theme="dark"]{--bg:#0B1830;--sf:#12264A;--tx:#EAF1FB;--mu:#A9B9D0;--bd:#24407A;--track:#1B3566;--az6:#6FB3FF}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;font:400 16px/24px Montserrat,system-ui,'Segoe UI',sans-serif;background:var(--bg);color:var(--tx)}
+header{background:linear-gradient(135deg,#00285A,#0052AB 55%,#007FFF);color:#fff;padding:40px 24px 48px;position:relative}
+header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:linear-gradient(90deg,#FFC20E,#F7841E)}
+.w{max-width:1080px;margin:0 auto}
+.org{font-size:14px;font-weight:600;opacity:.85;margin:0 0 12px}
+h1{font:800 clamp(26px,4vw,40px)/1.2 Montserrat,sans-serif;letter-spacing:-.02em;margin:0 0 8px}
+header p{margin:0;opacity:.9;font-size:14px}
+main{padding:32px 24px 64px}
+.g{display:grid;gap:16px}.g3{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}.g2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.c{background:var(--sf);border:1px solid var(--bd);border-radius:16px;padding:24px;box-shadow:var(--sh)}
+.k{font-size:14px;font-weight:600;color:var(--mu);margin:0 0 8px}
+.n{font:800 48px/56px Montserrat,sans-serif;letter-spacing:-.02em;margin:0;color:var(--az6)}
+.n small{font-size:18px;font-weight:600;color:var(--mu);letter-spacing:0}
+.s{font-size:13px;color:var(--mu);margin:8px 0 0}
+.big{display:flex;align-items:center;gap:24px}
+.ring{width:132px;height:132px;flex:none}
+.ring text{font:800 26px Montserrat,sans-serif;fill:var(--tx)}
+h2{font:700 22px/30px Montserrat,sans-serif;margin:40px 0 16px}
+.bar{display:grid;grid-template-columns:96px 1fr 56px;align-items:center;gap:12px;margin:10px 0;font-size:14px}
+.t{height:14px;background:var(--track);border-radius:999px;overflow:hidden}.t i{display:block;height:100%;border-radius:999px}
+.bar b{text-align:right;font-weight:700}
+.lg{display:flex;gap:20px;flex-wrap:wrap;font-size:13px;color:var(--mu);margin:0 0 8px}.lg span:before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;background:var(--c);margin-right:6px;vertical-align:-1px}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px;min-width:560px}
+th,td{padding:12px;text-align:right;border-bottom:1px solid var(--bd)}th:first-child,td:first-child{text-align:left}th{font-weight:700;color:var(--mu)}tfoot td{font-weight:800;border-bottom:0}
+.note{background:#FFFBEA;color:#14213D;border-left:4px solid var(--y);border-radius:10px;padding:16px 20px;font-size:14px;margin-top:24px}
+.note ul{margin:8px 0 0;padding-left:20px}.note li{margin:4px 0}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .note{background:#2A2A14;color:#EAF1FB}}
+@media(max-width:520px){.big{flex-direction:column;align-items:flex-start}.bar{grid-template-columns:80px 1fr 48px}}
+.ft{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 16px}.ft select,.ft input{font:500 14px Montserrat,sans-serif;height:44px;padding:0 12px;border:1px solid var(--bd);border-radius:10px;background:var(--sf);color:var(--tx)}.ft input{flex:1;min-width:200px}
+.ft select:focus-visible,.ft input:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(255,194,14,.55)}
+.sc{max-height:560px;overflow:auto;border-radius:10px;border:1px solid var(--bd)}.sc table{min-width:860px}
+.sc th{position:sticky;top:0;background:#2A3A55;color:#fff;text-align:center;border-bottom:0;z-index:1}.sc td{text-align:left}.sc td.m{text-align:center;font-weight:600;color:#14213D}
+.ok{background:#E7F6EE}.no{background:#FDECEC}.sp{background:#FFF3C4}.sc td.m.ok,.sc td.m.no,.sc td.m.sp{color:#14213D}
+.cnt{font-size:14px;color:var(--mu);margin:12px 0 0}
+@media(max-width:520px){.sc{max-height:480px}}
+</style></head><body>
+<header><div class="w"><p class="org">Kementerian Keuangan Republik Indonesia</p><h1>Pengisian Evaluasi Alumni Pelatihan Uji Bukti dalam Pemeriksaan Pajak</h1><p id="sub">Memuat data dari spreadsheet...</p></div></header>
+<main><div class="w">
+<div class="g g3" id="kpi"></div>
+<h2>Persentase alumni yang dinilai</h2><div class="g g2" id="pct"></div>
+<h2>Perkembangan per angkatan</h2>
+<div class="c"><div class="lg"><span style="--c:#0068D6">Alumni mengisi</span><span style="--c:#FFC20E">Dinilai rekan</span><span style="--c:#F7841E">Dinilai atasan</span></div><div id="bars" role="img" aria-label="Persentase per angkatan"></div>
+<div class="tw"><table><thead><tr><th>Angkatan</th><th>Alumni</th><th>Mengisi</th><th>Dinilai rekan</th><th>Dinilai atasan</th></tr></thead><tbody id="tb"></tbody><tfoot id="tf"></tfoot></table></div></div>
+<h2>Daftar periksa per alumni</h2>
+<div class="c"><div class="ft"><input id="q" type="search" placeholder="Cari nama atau unit kerja" aria-label="Cari nama atau unit kerja"><select id="fa" aria-label="Angkatan"><option value="">Semua angkatan</option></select><select id="fs" aria-label="Status"><option value="">Semua status</option><option>Lengkap</option><option>Sebagian</option><option>Belum ada</option></select><select id="fd" aria-label="Evaluasi diri"><option value="">Evaluasi diri: semua</option><option value="1">Sudah</option><option value="0">Belum</option></select><select id="fr" aria-label="Evaluasi rekan"><option value="">Evaluasi rekan: semua</option><option value="1">Sudah</option><option value="0">Belum</option></select><select id="ft" aria-label="Evaluasi atasan"><option value="">Evaluasi atasan: semua</option><option value="1">Sudah</option><option value="0">Belum</option></select></div>
+<div class="sc"><table><thead><tr><th>Angkatan</th><th>No</th><th style="text-align:left">Nama peserta</th><th style="text-align:left">Unit kerja</th><th>Evaluasi diri</th><th>Evaluasi rekan</th><th>Evaluasi atasan</th><th>Status keseluruhan</th></tr></thead><tbody id="cl"></tbody></table></div><p class="cnt" id="cc"></p></div>
+<div class="note"><b>Cara menghitung</b><ul id="nt"></ul></div>
+</div></main>
+<script>
+var D;function boot(data){D=data;
+var f=function(x){return x.toLocaleString('id-ID')},p=function(a,b){return (a/b*100).toLocaleString('id-ID',{minimumFractionDigits:1,maximumFractionDigits:1})};
+var tgl=new Date(D.end+'T00:00:00').toLocaleDateString('id-ID',{day:'numeric',month:'long',year:'numeric'});
+document.getElementById('sub').textContent='Data isian sampai '+tgl+'. Populasi: '+f(D.N)+' alumni dari '+D.rows.length+' angkatan. Diperbarui otomatis, dimuat '+D.upd+'.';
+var K=[['Alumni yang mengisi',D.a,'dari '+f(D.N)+' alumni ('+p(D.a,D.N)+'%)','Dari '+f(D.rawA)+' isian; isian ganda dihitung satu'],
+['Alumni yang dinilai rekan',D.r,'dari '+f(D.N)+' alumni','Dari '+f(D.rawR)+' isian rekan; banyak rekan untuk satu alumni dihitung satu'],
+['Alumni yang dinilai atasan',D.t,'dari '+f(D.N)+' alumni','Dari '+f(D.rawT)+' isian atasan; dihitung satu per alumni']];
+document.getElementById('kpi').innerHTML=K.map(function(k){return '<div class="c"><p class="k">'+k[0]+'</p><p class="n">'+f(k[1])+' <small>'+k[2]+'</small></p><p class="s">'+k[3]+'</p></div>'}).join('');
+function ring(v,c){var r=54,L=2*Math.PI*r;return '<svg class="ring" viewBox="0 0 132 132" role="img" aria-label="'+p(v,D.N)+' persen"><circle cx="66" cy="66" r="'+r+'" fill="none" stroke="var(--track)" stroke-width="14"/><circle cx="66" cy="66" r="'+r+'" fill="none" stroke="'+c+'" stroke-width="14" stroke-linecap="round" stroke-dasharray="'+(L*v/D.N)+' '+L+'" transform="rotate(-90 66 66)"/><text x="66" y="74" text-anchor="middle">'+p(v,D.N)+'%</text></svg>'}
+var P=[['Alumni dinilai rekan',D.r,'#FFC20E'],['Alumni dinilai atasan',D.t,'#F7841E']];
+document.getElementById('pct').innerHTML=P.map(function(x){return '<div class="c big">'+ring(x[1],x[2])+'<div><p class="k">'+x[0]+'</p><p class="n">'+p(x[1],D.N)+'<small>%</small></p><p class="s">'+f(x[1])+' dari '+f(D.N)+' alumni. Belum dinilai: '+f(D.N-x[1])+' alumni.</p></div></div>'}).join('');
+var C=['#0068D6','#FFC20E','#F7841E'];
+document.getElementById('bars').innerHTML=D.rows.map(function(r){return '<div style="margin:16px 0"><div style="font-weight:700;margin-bottom:4px">'+r[0]+'</div>'+[2,3,4].map(function(j,i){return '<div class="bar" style="margin:6px 0"><span>'+['Alumni','Rekan','Atasan'][i]+'</span><div class="t"><i style="width:'+(r[j]/r[1]*100)+'%;background:'+C[i]+'"></i></div><b>'+p(r[j],r[1])+'%</b></div>'}).join('')+'</div>'}).join('');
+document.getElementById('tb').innerHTML=D.rows.map(function(r){return '<tr><td>'+r[0]+'</td><td>'+f(r[1])+'</td><td>'+f(r[2])+'</td><td>'+f(r[3])+'</td><td>'+f(r[4])+'</td></tr>'}).join('');
+document.getElementById('tf').innerHTML='<tr><td>Total</td><td>'+f(D.N)+'</td><td>'+f(D.a)+'</td><td>'+f(D.r)+'</td><td>'+f(D.t)+'</td></tr>';
+document.getElementById('nt').innerHTML=['Setiap alumni dikenali dari NIP 18 digit pada nama yang dipilih di formulir, lalu dicocokkan dengan daftar peserta. Isian yang NIP-nya tidak ada di daftar: '+f(D.unm)+' orang (tidak dihitung).','Isian ganda dihitung satu, termasuk banyak rekan atau atasan yang menilai satu alumni.','Persentase memakai penyebut seluruh alumni ('+f(D.N)+'). Jika memakai penyebut alumni yang sudah mengisi ('+f(D.a)+'), yang dinilai rekan '+f(D.aR)+' ('+p(D.aR,D.a)+'%) dan yang dinilai atasan '+f(D.aT)+' ('+p(D.aT,D.a)+'%).','Daftar periksa memuat seluruh '+f(D.N)+' alumni. Status Lengkap = diri, rekan, dan atasan sudah mengisi; Sebagian = sebagian; Belum ada = belum ada satu pun.','Alumni dihitung dari kolom nama alumni yang terisi, tanpa memperhatikan kolom peran.'].map(function(x){return '<li>'+x+'</li>'}).join('');
+
+var st=function(r){var s=r[4]+(r[5]>0?1:0)+(r[6]>0?1:0);return s==3?'Lengkap':s==0?'Belum ada':'Sebagian'};
+var cls={'Lengkap':'ok','Sebagian':'sp','Belum ada':'no'};
+var cm=function(v,n){return v?'<td class="m ok">\u2713 Sudah'+(n>1?' ('+n+')':'')+'</td>':'<td class="m no">\u2717 Belum</td>'};
+var E=function(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;')};
+var fv=document.getElementById('fa').value;document.getElementById('fa').innerHTML='<option value="">Semua angkatan</option>';document.getElementById('fa').insertAdjacentHTML('beforeend',D.rows.map(function(r){return '<option>'+r[0]+'</option>'}).join(''));document.getElementById('fa').value=fv;
+function draw(){var q=document.getElementById('q').value.toLowerCase(),a=fa.value,s=fs.value,d=fd.value,r=fr.value,t=ft.value;
+var X=D.L.filter(function(x){return(!a||x[0]==a)&&(!s||st(x)==s)&&(!d||String(x[4])==d)&&(!r||String(x[5]>0?1:0)==r)&&(!t||String(x[6]>0?1:0)==t)&&(!q||(x[2]+' '+x[3]).toLowerCase().indexOf(q)>-1)});
+cl.innerHTML=X.map(function(x){var z=st(x);return '<tr><td>'+x[0]+'</td><td>'+x[1]+'</td><td>'+E(x[2])+'</td><td>'+E(x[3])+'</td>'+cm(x[4],1)+cm(x[5]>0,x[5])+cm(x[6]>0,x[6])+'<td class="m '+cls[z]+'">'+z+'</td></tr>'}).join('');
+cc.textContent='Menampilkan '+f(X.length)+' dari '+f(D.L.length)+' alumni. Angka dalam kurung = jumlah isian jika lebih dari satu; tetap dihitung satu alumni.'}
+if(!window._b){window._b=1;['q','fa','fs','fd','fr','ft'].forEach(function(i){document.getElementById(i).addEventListener('input',draw)})}draw();}
+function load(){google.script.run.withSuccessHandler(boot).withFailureHandler(function(e){document.getElementById('sub').textContent='Gagal memuat data: '+(e&&e.message?e.message:e)}).getData()}
+load();setInterval(load,300000);
+</script></body></html>
